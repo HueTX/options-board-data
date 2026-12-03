@@ -1,61 +1,69 @@
 {
-  "asOf": "2026-12-02T00:00:00Z",
-  "date": "2026-12-01",
+  "asOf": "2026-12-03T00:00:00Z",
+  "date": "2026-12-02",
   "ignitions": [
     {
-      "ticker": "LIT",
-      "x": 21.6
+      "ticker": "FDN",
+      "x": 20.4
     },
     {
-      "ticker": "FDN",
-      "x": 20.1
+      "ticker": "LIT",
+      "x": 18.5
     },
     {
       "ticker": "ITA",
-      "x": 13.5
+      "x": 13.0
     },
     {
       "ticker": "JDST",
-      "x": 9.6
+      "x": 9.5
     },
     {
       "ticker": "FAZ",
-      "x": 9.1
+      "x": 9.2
     },
     {
       "ticker": "TECS",
-      "x": 7.5
-    },
-    {
-      "ticker": "BIIB",
-      "x": 5.7
+      "x": 7.4
     },
     {
       "ticker": "NSC",
-      "x": 5.7
-    },
-    {
-      "ticker": "PS",
-      "x": 5.2
-    },
-    {
-      "ticker": "RL",
-      "x": 4.9
+      "x": 5.8
     },
     {
       "ticker": "YANG",
-      "x": 4.5
+      "x": 5.4
+    },
+    {
+      "ticker": "BIIB",
+      "x": 5.1
+    },
+    {
+      "ticker": "TAN",
+      "x": 5.0
     },
     {
       "ticker": "DUST",
       "x": 4.3
     },
     {
-      "ticker": "ZBH",
-      "x": 3.8
+      "ticker": "RL",
+      "x": 4.2
     },
     {
-      "ticker": "SOXX",
+      "ticker": "PS",
+      "x": 3.9
+    },
+    {
+      "ticker": "ZBH",
+      "x": 3.9
+    },
+    {
+      "ticker": "TECL",
+      "x": 3.7
+    },
+    {
+      "ticker": "NOC",
       "x": 3.4
     },
     {
@@ -63,12 +71,12 @@
       "x": 3.4
     },
     {
-      "ticker": "NOC",
-      "x": 3.1
+      "ticker": "PINS",
+      "x": 3.3
     },
     {
       "ticker": "JNUG",
-      "x": 3.1
+      "x": 3.2
     }
   ]
 }
