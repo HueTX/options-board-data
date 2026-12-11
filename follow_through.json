@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10T00:00:00Z",
-  "date": "2026-12-09",
+  "asOf": "2026-12-11T00:00:00Z",
+  "date": "2026-12-10",
   "ignitions": [
     {
       "ticker": "FDN",
@@ -8,70 +8,70 @@
     },
     {
       "ticker": "LIT",
-      "x": 15.0
-    },
-    {
-      "ticker": "NSC",
-      "x": 13.7
+      "x": 14.9
     },
     {
       "ticker": "JDST",
       "x": 10.4
     },
     {
-      "ticker": "FAZ",
-      "x": 9.7
+      "ticker": "ITA",
+      "x": 10.1
     },
     {
-      "ticker": "ITA",
+      "ticker": "FAZ",
       "x": 9.4
+    },
+    {
+      "ticker": "NSC",
+      "x": 8.5
     },
     {
       "ticker": "TECS",
       "x": 7.4
     },
     {
-      "ticker": "ARES",
-      "x": 5.7
+      "ticker": "YANG",
+      "x": 5.3
     },
     {
-      "ticker": "YANG",
-      "x": 5.4
+      "ticker": "CSX",
+      "x": 5.1
     },
     {
       "ticker": "DUST",
-      "x": 4.3
+      "x": 4.7
+    },
+    {
+      "ticker": "XLP",
+      "x": 4.2
     },
     {
       "ticker": "RL",
       "x": 4.2
     },
     {
-      "ticker": "ZBH",
-      "x": 4.2
+      "ticker": "PH",
+      "x": 3.9
     },
     {
-      "ticker": "PH",
+      "ticker": "ZBH",
+      "x": 3.9
+    },
+    {
+      "ticker": "ARES",
       "x": 3.8
     },
     {
-      "ticker": "GE",
-      "x": 3.5
-    },
-    {
-      "ticker": "BLK",
-      "x": 3.3
-    },
-    {
-      "ticker": "SNPS",
-      "x": 3.2
-    },
-    {
-      "ticker": "SYK",
-      "x": 3.0
+      "ticker": "NU",
+      "x": 3.4
     },
     {
       "ticker": "JNUG",
+      "x": 3.1
+    },
+    {
+      "ticker": "BLK",
       "x": 3.0
     }
   ]
