@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-11T00:00:00Z",
-  "date": "2026-12-10",
+  "asOf": "2026-12-14T00:00:00Z",
+  "date": "2026-12-11",
   "ignitions": [
     {
       "ticker": "FDN",
@@ -12,19 +12,15 @@
     },
     {
       "ticker": "JDST",
-      "x": 10.4
+      "x": 13.0
     },
     {
       "ticker": "ITA",
-      "x": 10.1
+      "x": 10.5
     },
     {
       "ticker": "FAZ",
-      "x": 9.4
-    },
-    {
-      "ticker": "NSC",
-      "x": 8.5
+      "x": 9.8
     },
     {
       "ticker": "TECS",
@@ -32,46 +28,66 @@
     },
     {
       "ticker": "YANG",
-      "x": 5.3
+      "x": 6.1
     },
     {
-      "ticker": "CSX",
-      "x": 5.1
+      "ticker": "GE",
+      "x": 5.5
+    },
+    {
+      "ticker": "NSC",
+      "x": 4.9
     },
     {
       "ticker": "DUST",
       "x": 4.7
     },
     {
+      "ticker": "PINS",
+      "x": 4.4
+    },
+    {
+      "ticker": "RL",
+      "x": 4.3
+    },
+    {
       "ticker": "XLP",
       "x": 4.2
     },
     {
-      "ticker": "RL",
+      "ticker": "CSX",
+      "x": 4.2
+    },
+    {
+      "ticker": "CME",
       "x": 4.2
     },
     {
       "ticker": "PH",
-      "x": 3.9
+      "x": 4.1
     },
     {
       "ticker": "ZBH",
-      "x": 3.9
+      "x": 3.7
     },
     {
-      "ticker": "ARES",
-      "x": 3.8
+      "ticker": "RIOT",
+      "x": 3.6
     },
     {
-      "ticker": "NU",
+      "ticker": "BLK",
       "x": 3.4
+    },
+    {
+      "ticker": "BIIB",
+      "x": 3.1
     },
     {
       "ticker": "JNUG",
       "x": 3.1
     },
     {
-      "ticker": "BLK",
+      "ticker": "EDC",
       "x": 3.0
     }
   ]
