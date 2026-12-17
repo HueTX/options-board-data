@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-16T00:00:00Z",
-  "date": "2026-12-15",
+  "asOf": "2026-12-17T00:00:00Z",
+  "date": "2026-12-16",
   "ignitions": [
     {
       "ticker": "FDN",
@@ -11,84 +11,96 @@
       "x": 13.9
     },
     {
-      "ticker": "JDST",
-      "x": 12.5
+      "ticker": "FAZ",
+      "x": 13.7
     },
     {
       "ticker": "ITA",
-      "x": 11.9
+      "x": 12.6
     },
     {
-      "ticker": "FAZ",
-      "x": 10.0
+      "ticker": "JDST",
+      "x": 12.3
     },
     {
-      "ticker": "GILD",
-      "x": 8.1
+      "ticker": "DIS",
+      "x": 11.2
     },
     {
       "ticker": "TECS",
-      "x": 7.0
+      "x": 7.2
     },
     {
       "ticker": "NSC",
-      "x": 7.0
+      "x": 6.7
     },
     {
-      "ticker": "MRK",
-      "x": 5.7
+      "ticker": "GILD",
+      "x": 6.6
     },
     {
-      "ticker": "YANG",
-      "x": 5.6
-    },
-    {
-      "ticker": "APO",
-      "x": 4.9
+      "ticker": "XLP",
+      "x": 6.3
     },
     {
       "ticker": "RL",
-      "x": 4.9
+      "x": 6.0
     },
     {
-      "ticker": "DUST",
-      "x": 4.6
+      "ticker": "YANG",
+      "x": 5.8
     },
     {
       "ticker": "PS",
-      "x": 4.4
+      "x": 4.6
     },
     {
-      "ticker": "ZBH",
-      "x": 4.4
-    },
-    {
-      "ticker": "EDC",
+      "ticker": "DUST",
       "x": 4.3
     },
     {
-      "ticker": "RIOT",
-      "x": 4.2
+      "ticker": "ZBH",
+      "x": 4.1
     },
     {
       "ticker": "PH",
+      "x": 4.0
+    },
+    {
+      "ticker": "EDC",
+      "x": 4.0
+    },
+    {
+      "ticker": "ICE",
+      "x": 3.9
+    },
+    {
+      "ticker": "NET",
+      "x": 3.8
+    },
+    {
+      "ticker": "CSX",
       "x": 3.6
     },
     {
+      "ticker": "JNUG",
+      "x": 3.4
+    },
+    {
       "ticker": "BLK",
+      "x": 3.3
+    },
+    {
+      "ticker": "MNST",
       "x": 3.2
+    },
+    {
+      "ticker": "TECL",
+      "x": 3.1
     },
     {
       "ticker": "TAN",
       "x": 3.1
-    },
-    {
-      "ticker": "JNUG",
-      "x": 3.1
-    },
-    {
-      "ticker": "TECL",
-      "x": 3.0
     }
   ]
 }
