@@ -1,26 +1,26 @@
 {
-  "asOf": "2026-12-18T00:00:00Z",
-  "date": "2026-12-17",
+  "asOf": "2026-12-21T00:00:00Z",
+  "date": "2026-12-18",
   "ignitions": [
     {
-      "ticker": "ITA",
-      "x": 15.2
+      "ticker": "PS",
+      "x": 18.0
     },
     {
       "ticker": "LIT",
-      "x": 15.1
-    },
-    {
-      "ticker": "JDST",
-      "x": 13.5
+      "x": 15.6
     },
     {
       "ticker": "FAZ",
-      "x": 13.2
+      "x": 14.0
     },
     {
-      "ticker": "GILD",
-      "x": 9.0
+      "ticker": "JDST",
+      "x": 12.5
+    },
+    {
+      "ticker": "ITA",
+      "x": 12.2
     },
     {
       "ticker": "TECS",
@@ -28,87 +28,71 @@
     },
     {
       "ticker": "NSC",
-      "x": 6.5
+      "x": 6.4
     },
     {
-      "ticker": "RL",
-      "x": 5.7
+      "ticker": "YANG",
+      "x": 5.2
     },
     {
       "ticker": "FDN",
       "x": 5.2
     },
     {
-      "ticker": "YANG",
-      "x": 5.1
-    },
-    {
-      "ticker": "ROK",
-      "x": 4.7
-    },
-    {
-      "ticker": "XLP",
-      "x": 4.3
+      "ticker": "GILD",
+      "x": 4.5
     },
     {
       "ticker": "DUST",
+      "x": 4.4
+    },
+    {
+      "ticker": "DRIP",
       "x": 4.3
     },
     {
-      "ticker": "SOXX",
-      "x": 4.2
+      "ticker": "ROK",
+      "x": 4.3
     },
     {
-      "ticker": "ZBH",
-      "x": 4.1
-    },
-    {
-      "ticker": "EDC",
+      "ticker": "SPXL",
       "x": 4.0
     },
     {
-      "ticker": "SPXU",
+      "ticker": "RL",
+      "x": 4.0
+    },
+    {
+      "ticker": "ZBH",
+      "x": 3.9
+    },
+    {
+      "ticker": "EDC",
       "x": 3.8
     },
     {
-      "ticker": "KRE",
-      "x": 3.6
+      "ticker": "PTON",
+      "x": 3.4
     },
     {
-      "ticker": "ICE",
-      "x": 3.5
+      "ticker": "CARR",
+      "x": 3.2
     },
     {
-      "ticker": "XLRE",
-      "x": 3.5
-    },
-    {
-      "ticker": "PS",
-      "x": 3.5
+      "ticker": "BNTX",
+      "x": 3.2
     },
     {
       "ticker": "TECL",
       "x": 3.2
     },
     {
-      "ticker": "BIIB",
+      "ticker": "PH",
       "x": 3.2
     },
     {
       "ticker": "JNUG",
-      "x": 3.2
-    },
-    {
-      "ticker": "ARES",
       "x": 3.1
-    },
-    {
-      "ticker": "TAN",
-      "x": 3.1
-    },
-    {
-      "ticker": "SPXL",
-      "x": 3.0
     }
   ]
 }
