@@ -1,97 +1,77 @@
 {
-  "asOf": "2026-12-21T00:00:00Z",
-  "date": "2026-12-18",
+  "asOf": "2026-12-22T00:00:00Z",
+  "date": "2026-12-21",
   "ignitions": [
     {
-      "ticker": "PS",
-      "x": 18.0
+      "ticker": "FDN",
+      "x": 92.3
     },
     {
       "ticker": "LIT",
-      "x": 15.6
-    },
-    {
-      "ticker": "FAZ",
-      "x": 14.0
-    },
-    {
-      "ticker": "JDST",
-      "x": 12.5
-    },
-    {
-      "ticker": "ITA",
-      "x": 12.2
-    },
-    {
-      "ticker": "TECS",
-      "x": 7.2
+      "x": 13.8
     },
     {
       "ticker": "NSC",
-      "x": 6.4
+      "x": 13.7
     },
     {
-      "ticker": "YANG",
-      "x": 5.2
+      "ticker": "FAZ",
+      "x": 12.9
     },
     {
-      "ticker": "FDN",
-      "x": 5.2
+      "ticker": "ITA",
+      "x": 10.7
     },
     {
-      "ticker": "GILD",
-      "x": 4.5
+      "ticker": "XLRE",
+      "x": 8.1
+    },
+    {
+      "ticker": "PS",
+      "x": 8.1
+    },
+    {
+      "ticker": "TECS",
+      "x": 5.6
+    },
+    {
+      "ticker": "JDST",
+      "x": 4.8
+    },
+    {
+      "ticker": "GDXJ",
+      "x": 4.2
+    },
+    {
+      "ticker": "TAN",
+      "x": 4.2
+    },
+    {
+      "ticker": "ZBH",
+      "x": 4.1
     },
     {
       "ticker": "DUST",
-      "x": 4.4
-    },
-    {
-      "ticker": "DRIP",
-      "x": 4.3
-    },
-    {
-      "ticker": "ROK",
-      "x": 4.3
-    },
-    {
-      "ticker": "SPXL",
       "x": 4.0
     },
     {
       "ticker": "RL",
-      "x": 4.0
-    },
-    {
-      "ticker": "ZBH",
-      "x": 3.9
-    },
-    {
-      "ticker": "EDC",
       "x": 3.8
     },
     {
-      "ticker": "PTON",
+      "ticker": "YANG",
       "x": 3.4
     },
     {
-      "ticker": "CARR",
-      "x": 3.2
+      "ticker": "EDC",
+      "x": 3.4
     },
     {
-      "ticker": "BNTX",
-      "x": 3.2
+      "ticker": "GILD",
+      "x": 3.1
     },
     {
       "ticker": "TECL",
-      "x": 3.2
-    },
-    {
-      "ticker": "PH",
-      "x": 3.2
-    },
-    {
-      "ticker": "JNUG",
       "x": 3.1
     }
   ]
