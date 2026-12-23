@@ -1,78 +1,86 @@
 {
-  "asOf": "2026-12-22T00:00:00Z",
-  "date": "2026-12-21",
+  "asOf": "2026-12-23T00:00:00Z",
+  "date": "2026-12-22",
   "ignitions": [
     {
       "ticker": "FDN",
       "x": 92.3
     },
     {
-      "ticker": "LIT",
-      "x": 13.8
+      "ticker": "ITA",
+      "x": 16.0
     },
     {
-      "ticker": "NSC",
-      "x": 13.7
+      "ticker": "LIT",
+      "x": 11.8
     },
     {
       "ticker": "FAZ",
-      "x": 12.9
-    },
-    {
-      "ticker": "ITA",
-      "x": 10.7
+      "x": 10.3
     },
     {
       "ticker": "XLRE",
-      "x": 8.1
-    },
-    {
-      "ticker": "PS",
-      "x": 8.1
+      "x": 7.7
     },
     {
       "ticker": "TECS",
-      "x": 5.6
+      "x": 6.5
     },
     {
-      "ticker": "JDST",
-      "x": 4.8
-    },
-    {
-      "ticker": "GDXJ",
-      "x": 4.2
-    },
-    {
-      "ticker": "TAN",
-      "x": 4.2
-    },
-    {
-      "ticker": "ZBH",
-      "x": 4.1
-    },
-    {
-      "ticker": "DUST",
-      "x": 4.0
-    },
-    {
-      "ticker": "RL",
-      "x": 3.8
+      "ticker": "NSC",
+      "x": 6.4
     },
     {
       "ticker": "YANG",
-      "x": 3.4
+      "x": 5.4
+    },
+    {
+      "ticker": "JDST",
+      "x": 5.2
+    },
+    {
+      "ticker": "TAN",
+      "x": 4.4
+    },
+    {
+      "ticker": "RL",
+      "x": 4.4
+    },
+    {
+      "ticker": "DUST",
+      "x": 3.9
+    },
+    {
+      "ticker": "PS",
+      "x": 3.8
+    },
+    {
+      "ticker": "ZBH",
+      "x": 3.8
+    },
+    {
+      "ticker": "RIOT",
+      "x": 3.7
+    },
+    {
+      "ticker": "GDXJ",
+      "x": 3.7
     },
     {
       "ticker": "EDC",
-      "x": 3.4
+      "x": 3.6
     },
     {
       "ticker": "GILD",
+      "x": 3.3
+    },
+    {
+      "ticker": "JCI",
       "x": 3.1
     },
     {
-      "ticker": "TECL",
-      "x": 3.1
+      "ticker": "SPXL",
+      "x": 3.0
     }
   ]
 }
