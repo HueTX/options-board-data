@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-24T00:00:00Z",
-  "date": "2026-12-23",
+  "asOf": "2026-12-28T00:00:00Z",
+  "date": "2026-12-24",
   "ignitions": [
     {
       "ticker": "FDN",
@@ -8,35 +8,39 @@
     },
     {
       "ticker": "ITA",
-      "x": 28.0
+      "x": 40.6
+    },
+    {
+      "ticker": "TAN",
+      "x": 13.4
     },
     {
       "ticker": "FAZ",
-      "x": 10.0
+      "x": 10.5
     },
     {
       "ticker": "LIT",
-      "x": 9.5
-    },
-    {
-      "ticker": "XLRE",
-      "x": 7.5
-    },
-    {
-      "ticker": "YANG",
-      "x": 6.7
+      "x": 8.9
     },
     {
       "ticker": "TECS",
+      "x": 6.6
+    },
+    {
+      "ticker": "YANG",
       "x": 6.5
     },
     {
-      "ticker": "NSC",
-      "x": 6.1
+      "ticker": "JDST",
+      "x": 5.4
     },
     {
-      "ticker": "JDST",
+      "ticker": "XLRE",
       "x": 5.1
+    },
+    {
+      "ticker": "UNP",
+      "x": 4.7
     },
     {
       "ticker": "RL",
@@ -44,14 +48,18 @@
     },
     {
       "ticker": "SPXU",
-      "x": 4.0
+      "x": 4.3
     },
     {
       "ticker": "DUST",
-      "x": 3.9
+      "x": 4.0
     },
     {
       "ticker": "ZBH",
+      "x": 4.0
+    },
+    {
+      "ticker": "EW",
       "x": 3.7
     },
     {
@@ -59,20 +67,12 @@
       "x": 3.7
     },
     {
-      "ticker": "TECL",
-      "x": 3.3
+      "ticker": "OTIS",
+      "x": 3.4
     },
     {
-      "ticker": "TAN",
-      "x": 3.3
-    },
-    {
-      "ticker": "GDXJ",
-      "x": 3.1
-    },
-    {
-      "ticker": "GILD",
-      "x": 3.0
+      "ticker": "PS",
+      "x": 3.4
     }
   ]
 }
