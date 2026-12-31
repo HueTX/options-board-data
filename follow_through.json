@@ -1,97 +1,93 @@
 {
-  "asOf": "2026-12-30T00:00:00Z",
-  "date": "2026-12-29",
+  "asOf": "2026-12-31T00:00:00Z",
+  "date": "2026-12-30",
   "ignitions": [
     {
       "ticker": "FDN",
-      "x": 92.3
+      "x": 93.6
+    },
+    {
+      "ticker": "XLRE",
+      "x": 25.1
     },
     {
       "ticker": "ITA",
-      "x": 18.1
+      "x": 18.2
     },
     {
       "ticker": "FAZ",
-      "x": 12.4
-    },
-    {
-      "ticker": "TAN",
-      "x": 10.2
+      "x": 14.6
     },
     {
       "ticker": "LIT",
-      "x": 9.9
+      "x": 11.0
+    },
+    {
+      "ticker": "TAN",
+      "x": 10.7
+    },
+    {
+      "ticker": "EDZ",
+      "x": 10.5
     },
     {
       "ticker": "FAS",
-      "x": 8.5
+      "x": 8.3
     },
     {
       "ticker": "TECS",
       "x": 6.8
     },
     {
-      "ticker": "EDZ",
-      "x": 6.0
-    },
-    {
-      "ticker": "JDST",
-      "x": 5.9
-    },
-    {
-      "ticker": "DUK",
-      "x": 5.5
-    },
-    {
-      "ticker": "XLRE",
-      "x": 5.1
+      "ticker": "OTIS",
+      "x": 6.2
     },
     {
       "ticker": "YANG",
-      "x": 5.0
+      "x": 6.2
+    },
+    {
+      "ticker": "JDST",
+      "x": 6.0
     },
     {
       "ticker": "DUST",
-      "x": 4.2
-    },
-    {
-      "ticker": "RL",
-      "x": 3.8
+      "x": 4.1
     },
     {
       "ticker": "EW",
+      "x": 3.8
+    },
+    {
+      "ticker": "RL",
       "x": 3.7
     },
     {
-      "ticker": "ZBH",
-      "x": 3.7
+      "ticker": "XLC",
+      "x": 3.5
     },
     {
       "ticker": "SPXU",
-      "x": 3.6
+      "x": 3.5
+    },
+    {
+      "ticker": "ZBH",
+      "x": 3.5
     },
     {
       "ticker": "YINN",
-      "x": 3.5
-    },
-    {
-      "ticker": "OTIS",
-      "x": 3.5
-    },
-    {
-      "ticker": "EDC",
       "x": 3.4
     },
     {
-      "ticker": "PS",
+      "ticker": "EDC",
+      "x": 3.3
+    },
+    {
+      "ticker": "PH",
       "x": 3.2
     },
     {
-      "ticker": "GILD",
-      "x": 3.1
-    },
-    {
-      "ticker": "TECL",
+      "ticker": "JNUG",
       "x": 3.0
     }
   ]
